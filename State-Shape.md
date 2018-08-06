@@ -14,15 +14,14 @@
     businesses: {
       3: {
         id:3,
-        address: '123 Broadway Street',
+        latitude: -123.232,
+        longitude: 23.219
         city: 'San Francisco',
-        State: 'CA',
         zipCode: 98765,
         name: 'Broadway Pizza',
         price: '$$',
         hours: '12:00pm - 9:00pm',
         phone: '(111) 111-1111',
-        keywords: 'Pizza',
         Review_id: [2]
       }
     },
@@ -39,9 +38,21 @@
       1: {
         id:1,
         user_id:1,
-        business_id:3,
-        photo_url: 'PathToUrl'
+        business_id:3
       }
+    },
+    keywords: {
+       1: {
+        id:1,
+        name: 'fast food'
+       }
+    },
+     category: {
+       1: {
+         id: 1,
+         business_id: 3,
+         keyword_id: 1
+       }
     }
   }
 
