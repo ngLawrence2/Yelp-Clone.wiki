@@ -22,7 +22,8 @@
         price: '$$',
         hours: '12:00pm - 9:00pm',
         phone: '(111) 111-1111',
-        Review_id: [2]
+        review_id: [2],
+        category_id: [1]
       }
     },
     reviews: {
