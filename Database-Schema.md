@@ -1,4 +1,4 @@
-Users
+`Users`
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -11,7 +11,7 @@ Users
 | zip code        | string    | not null                  |
 | Birthday        | string    | optional                  |
 
-Business
+`Business`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -26,7 +26,7 @@ Business
 | phone       | string    | not null              |
 
 
-Review
+`Review`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -36,7 +36,7 @@ Review
 | body        | text      | not null                       |
 | rating      | integer   | not null, indexed              |
 
-Photos
+`Photos`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -45,14 +45,14 @@ Photos
 | review_id   | integer   | not null, foreign key, indexed |
 | caption     | string    | optional                       |
 
-Keywords
+`Keywords`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 
-Categories
+`Categories`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
