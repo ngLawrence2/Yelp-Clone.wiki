@@ -11,6 +11,7 @@
 | zip code        | string    | not null                  |
 | Birthday        | string    | optional                  |
 
+
 `Business`
 
 | Column Name | Data Type | Details               |
@@ -36,14 +37,22 @@
 | body        | text      | not null                       |
 | rating      | integer   | not null, indexed              |
 
+* user_id will reference the user table as the owner of the review
+* business_id will reference the business table as to where this review belongs to
+
 `Photos`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | business_id | integer   | not null, foreign key, indexed |
-| review_id   | integer   | not null, foreign key, indexed |
-| caption     | string    | optional                       |
+| review_id   | integer   | foreign key, indexed           |
+| user_id     | Integer   | not null, foreign key, indexed |
+| caption     | string    |                                |
+
+* user_id will reference the user table as the owner of the photo
+* business_id will reference the business table as the photo 
+* review_id will reference the review table as the photo included with the review
 
 `Keywords`
 
@@ -51,6 +60,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
+
 
 `Categories`
 
@@ -60,4 +70,5 @@
 | business_id | integer   | not null,foreign key, indexed  |
 | keyword_id  | integer   | not null, foreign key, indexed |
 
-
+* business_id will reference the business table.
+* keyword_id will reference the keyword table
