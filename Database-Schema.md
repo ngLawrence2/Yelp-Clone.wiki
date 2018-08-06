@@ -16,15 +16,15 @@ Business
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| Address     | string    | not null              |
 | city        | string    | not null              |
-| state       | string    | not null              |
+| Longitude   | float     | not null              |
+| Latitude    | float     | not null              |
 | zip code    | integer   | not null              |
 | name        | string    | not null, indexed     |
 | hours       | string    | not null              |
 | price       | string    | not null              |
 | phone       | string    | not null              |
-| keywords    | string    | not null              |
+
 
 Review
 
@@ -44,4 +44,20 @@ Photos
 | business_id | integer   | not null, foreign key, indexed |
 | review_id   | integer   | not null, foreign key, indexed |
 | caption     | string    | optional                       |
-| image_url   | string    | not null                       |
+
+Keywords
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+
+Categories
+
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| business_id | integer   | not null,foreign key, indexed  |
+| keyword_id  | integer   | not null, foreign key, indexed |
+
+
