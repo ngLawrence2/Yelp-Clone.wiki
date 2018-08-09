@@ -18,6 +18,7 @@ Yelp Clone is a  application that allows users to search for businesses and give
       * Logged in users can write reviews for a business
       * Users can see reviews in a business show page
       * Reviews can include photos
+      * CRUD feature
 ### 6. Map (08/17/18 2 days) 
       * Markers on map that display where the business is located
       * Shows route to get to business
