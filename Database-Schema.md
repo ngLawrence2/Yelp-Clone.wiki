@@ -9,7 +9,7 @@
 | fname           | string    | not null                  |
 | lname           | string    | not null                  |
 | zip code        | string    | not null                  |
-| Birthday        | string    | optional                  |
+
 
 
 `Business`
