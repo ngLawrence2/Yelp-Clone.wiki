@@ -25,8 +25,6 @@
 | hours       | string    | not null              |
 | price       | string    | not null              |
 | phone       | string    | not null              |
-| numOfStars  | integer    | not null              |
-| numOfReviews   | integer    | not null              |
 | address   | string    | not null              |
 
 
